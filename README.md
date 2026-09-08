@@ -66,7 +66,7 @@ Public health monitoring
 
 Clone the repository
 
-git clone https://github.com/your-username/healthcare-bigdata.git
+git clone https://github.com/manvitha2005/healthcare-bigdata.git
 
 Navigate to project folder
 
